@@ -20,7 +20,11 @@ class App extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       // Required by the picker and its editors.
       localizationsDelegates: StoryPicker.localizationsDelegates,
-      home: Scaffold(appBar: AppBar(title: const Text('Example')), body: const Content(), backgroundColor: Colors.blue),
+      home: Scaffold(
+        appBar: AppBar(title: const Text('Example')),
+        body: const Content(),
+        backgroundColor: Colors.blue,
+      ),
     );
   }
 }
@@ -65,7 +69,11 @@ class _ContentState extends State<Content> {
                 decoration: BoxDecoration(gradient: background.gradient),
                 alignment: Alignment.center,
                 padding: const EdgeInsets.all(16),
-                child: Text(text, textAlign: textAlign, style: TextStyle(fontFamily: fontFamily, fontSize: 24, color: background.textColor)),
+                child: Text(
+                  text,
+                  textAlign: textAlign,
+                  style: TextStyle(fontFamily: fontFamily, fontSize: 24, color: background.textColor),
+                ),
               ),
               null => const SizedBox(),
             },
