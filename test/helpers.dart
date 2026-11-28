@@ -4,8 +4,8 @@ import 'dart:typed_data';
 
 import 'package:camera_platform_interface/camera_platform_interface.dart';
 import 'package:file_picker/file_picker.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:path_provider_platform_interface/path_provider_platform_interface.dart';
 import 'package:pro_video_editor/pro_video_editor.dart';
 import 'package:story_picker/story_picker.dart';
@@ -153,7 +153,7 @@ File writeTestImage([String name = 'image.png']) => File('${_tempDir.path}/$name
   ]);
 
 /// Host app with a button that opens the picker and keeps its result. It still
-/// uses package:flutter/material.dart, to check the picker works in apps that
+/// uses package:material_ui/material_ui.dart, to check the picker works in apps that
 /// have not migrated to package:material_ui.
 class Host extends StatefulWidget {
   const Host(this.options, {super.key});

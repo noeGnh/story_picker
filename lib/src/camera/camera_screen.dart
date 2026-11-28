@@ -3,9 +3,9 @@ import 'dart:async';
 import 'package:camera/camera.dart';
 import 'package:material_ui/material_ui.dart';
 
-import '../media_picker.dart';
 import '../editor/image_editor_screen.dart';
 import '../editor/video_editor_screen.dart';
+import '../media_picker.dart';
 import '../scope.dart';
 import '../text/text_screen.dart';
 import '../widgets/overlay_controls.dart';

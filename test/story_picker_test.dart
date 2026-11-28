@@ -1,6 +1,6 @@
 import 'package:camera_platform_interface/camera_platform_interface.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:story_picker/story_picker.dart';
 
 import 'helpers.dart';
@@ -11,7 +11,9 @@ void main() {
   testWidgets('fails with a clear message when the localizations are missing', (tester) async {
     late BuildContext context;
     await tester.pumpWidget(
-      MaterialApp(
+      WidgetsApp(
+        color: const Color(0xFF000000),
+        pageRouteBuilder: <T>(settings, builder) => PageRouteBuilder<T>(settings: settings, pageBuilder: (context, _, _) => builder(context)),
         home: Builder(
           builder: (c) {
             context = c;

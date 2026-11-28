@@ -16,7 +16,7 @@ abstract final class StoryPicker {
   /// Since Flutter 3.47 Material and Cupertino live in package:material_ui
   /// and package:cupertino_ui, with their own localization types: the
   /// delegates of package:flutter_localizations do not cover them, even in an
-  /// app that still uses package:flutter/material.dart.
+  /// app that still uses package:material_ui/material_ui.dart.
   static const localizationsDelegates = GlobalMaterialLocalizations.delegates;
 
   /// Opens the story camera and returns what the user created, or null when

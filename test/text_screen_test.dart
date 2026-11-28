@@ -1,7 +1,7 @@
 import 'package:camera_platform_interface/camera_platform_interface.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart' as ui show IconButton;
+import 'package:material_ui/material_ui.dart';
 import 'package:story_picker/story_picker.dart';
 
 import 'helpers.dart';
